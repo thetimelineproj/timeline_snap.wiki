@@ -12,3 +12,8 @@
 * https://snapcraft.io/blog/development-tips-and-tricks-snap-try-and-snapcraft-pack
 * https://snapcraft.io/blog/zero-to-snap-rev-up-your-packaging
 * https://snapcraft.io/blog/zero-to-hero-snap-me-up-before-you-go
+
+# Snapcraft 3.0
+
+* https://snapcraft.io/docs/t/upgrading-snapcraft/11658
+* https://snapcraft.io/docs/release-notes-snapcraft-3-0
