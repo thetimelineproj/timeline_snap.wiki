@@ -17,3 +17,4 @@
 
 * https://snapcraft.io/docs/t/upgrading-snapcraft/11658
 * https://snapcraft.io/docs/release-notes-snapcraft-3-0
+* https://community.kde.org/Guidelines_and_HOWTOs/Snap
