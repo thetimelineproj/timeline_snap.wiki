@@ -4,6 +4,7 @@
 * https://tutorials.ubuntu.com/tutorial/create-your-first-snap
 * https://tutorials.ubuntu.com/tutorial/snap-a-python-application
 * https://docs.snapcraft.io/build-snaps/python
+* https://gist.github.com/popey/1d4782a3dd762924436ee4ccadca3448  Script to automate cleanup and build of snap 
 
 ## Base snaps, tutorials and other 2019 links
 
