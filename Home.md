@@ -13,8 +13,12 @@
 * https://snapcraft.io/blog/zero-to-snap-rev-up-your-packaging
 * https://snapcraft.io/blog/zero-to-hero-snap-me-up-before-you-go
 
-# Snapcraft 3.0
+## Snapcraft 3.0
 
 * https://snapcraft.io/docs/t/upgrading-snapcraft/11658
 * https://snapcraft.io/docs/release-notes-snapcraft-3-0
 * https://community.kde.org/Guidelines_and_HOWTOs/Snap
+
+## Timeline 2.0.0
+
+* https://medium.com/@abulka/getting-python-and-wxpython-apps-into-the-ubuntu-app-store-ccca7ae537a3
