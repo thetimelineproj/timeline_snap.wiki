@@ -23,3 +23,13 @@
 ## Timeline 2.0.0
 
 * https://medium.com/@abulka/getting-python-and-wxpython-apps-into-the-ubuntu-app-store-ccca7ae537a3
+
+## Multipass cleaning
+
+`snapcraft clean will clean the specific instance`
+`multipass delete will delete vm instances in the background`
+`manual deletion of content under /var/`
+
+Ref https://bugs.launchpad.net/snapcraft/+bug/1814274
+
+`multipass purge` is also handy...
