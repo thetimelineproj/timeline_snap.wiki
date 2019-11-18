@@ -26,9 +26,11 @@
 
 ## Multipass cleaning
 
-`snapcraft clean will clean the specific instance`
-`multipass delete will delete vm instances in the background`
-`manual deletion of content under /var/`
+```
+snapcraft clean will clean the specific instance
+multipass delete will delete vm instances in the background
+manual deletion of content under /var/
+```
 
 Ref https://bugs.launchpad.net/snapcraft/+bug/1814274
 
