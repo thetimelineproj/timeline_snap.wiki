@@ -26,6 +26,10 @@
 
 * https://medium.com/@abulka/getting-python-and-wxpython-apps-into-the-ubuntu-app-store-ccca7ae537a3
 
+## wxPython
+
+Switch from `python3-wxgtk4.0` stage-packages to `wxPython` python-package on core22 ref https://github.com/yt-dlg/yt-dlg/blob/264699bb425efd988523ebb8bbfb8f67d009f884/snapcraft.yaml#L45C9-L45C78
+
 ## Multipass cleaning
 
 ```
