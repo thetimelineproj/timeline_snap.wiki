@@ -6,7 +6,7 @@
 * https://docs.snapcraft.io/build-snaps/python
 * https://gist.github.com/popey/1d4782a3dd762924436ee4ccadca3448  Script to automate cleanup and build of snap 
 
-## Base snaps, tutorials and other 2019 links
+## Base snaps, tutorials and other links
 
 * https://snapcraft.io/blog/introduction-to-snapcraft
 * https://snapcraft.io/docs/base-snaps
@@ -14,6 +14,7 @@
 * https://snapcraft.io/docs/snap-try & https://snapcraft.io/docs/iterating-over-a-build
 * https://snapcraft.io/blog/zero-to-snap-rev-up-your-packaging
 * https://snapcraft.io/blog/zero-to-hero-snap-me-up-before-you-go
+* https://documentation.ubuntu.com/lxd/en/stable-4.0/storage/#growing-a-loop-backed-zfs-pool
 
 ## Snapcraft 3.0
 
