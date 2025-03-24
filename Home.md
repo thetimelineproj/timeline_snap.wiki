@@ -10,7 +10,8 @@
 
 * https://snapcraft.io/blog/introduction-to-snapcraft
 * https://snapcraft.io/docs/base-snaps
-* https://kyrofa.com/posts/develop-your-snaps-faster & https://snapcraft.io/blog/development-tips-and-tricks-snap-try-and-snapcraft-pack & https://snapcraft.io/docs/snap-try
+* https://kyrofa.com/posts/develop-your-snaps-faster & https://snapcraft.io/blog/development-tips-and-tricks-snap-try-and-snapcraft-pack
+* https://snapcraft.io/docs/snap-try & https://snapcraft.io/docs/iterating-over-a-build
 * https://snapcraft.io/blog/zero-to-snap-rev-up-your-packaging
 * https://snapcraft.io/blog/zero-to-hero-snap-me-up-before-you-go
 
