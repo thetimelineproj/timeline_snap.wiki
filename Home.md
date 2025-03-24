@@ -30,6 +30,8 @@
 
 Switch from `python3-wxgtk4.0` stage-packages to `wxPython` python-package on core22 ref https://github.com/yt-dlg/yt-dlg/blob/264699bb425efd988523ebb8bbfb8f67d009f884/snapcraft.yaml#L45C9-L45C78
 
+See https://github.com/Splawik/pytigon-tools/blob/90983479c0e05e0291b58366227d1fa3446f403d/pytigon-snap/snap/snapcraft.yaml#L92 for core24 example using `python3-wxgtk4.0`
+
 ## Multipass cleaning
 
 ```
